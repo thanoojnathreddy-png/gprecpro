@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile ID Card</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f4f8;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .page-heading {
+      font-size: 2rem;
+      color: #1e293b;
+      margin-bottom: 24px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .id-card {
+      width: 500px;
+      height: 700px;
+      background-color: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid #e2e8f0;
+    }
+
+    .card-header {
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      height: 230px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      position: relative;
+      margin-bottom: 50px;
+    }
+
+    .avatar {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      background-color: #cbd5e1;
+      border: 4px solid #ffffff;
+      position:relative;
+      bottom: -45px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    .card-body {
+      padding: 0 24px;
+      text-align: center;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .student-name {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 4px;
+    }
+
+    .detail-group {
+      background-color: #f8fafc;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid #e2e8f0;
+    }
+
+    .detail-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      color: #64748b;
+      letter-spacing: 0.5px;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .detail-value {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #334155;
+    }
+
+    .card-footer {
+      padding: 20px 24px;
+    }
+
+    .view-btn {
+      width: 100%;
+      padding: 12px;
+      background-color: #2563eb;
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+    }
+
+    .view-btn:hover {
+      background-color: #1d4ed8;
+    }
+
+    .view-btn:active {
+      transform: scale(0.98);
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1 class="page-heading">Student Profile</h1>
+
+  <div class="id-card">
+    <div class="card-header">
+      <div class="avatar">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrTOzH21B8RebRTQxW8Ig1U4svsSOoi1atB2JIX8JyU6aeSPQxWWLF7FPhnDnDCJo2P4SXWp0FdzpqBFw6sFhe8Ir0G5PpChx_fRSYXA&s=10"
+          alt="" kagashi height="50px" wwidth="50px">
+      </div>
+    </div>
+
+    <div class="card-body">
+      <h2 class="student-name">Aarav Sharma</h2>
+
+      <div class="detail-group">
+        <span class="detail-label">Roll No</span>
+        <span class="detail-value">23CS1045</span>
+      </div>
+
+      <div class="detail-group">
+        <span class="detail-label">Branch</span>
+        <span class="detail-value">Computer Science & Engineering</span>
+      </div>
+
+      <div class="detail-group">
+        <span class="detail-label">College</span>
+        <span class="detail-value">National Institute of Technology</span>
+      </div>
+    </div>
+
+    <div class="card-footer">
+      <button class="view-btn" onclick="alert('Opening full profile...')">View Profile</button>
+    </div>
+  </div>
+
+</body>
+
+</html>
