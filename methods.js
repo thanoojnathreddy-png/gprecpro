@@ -63,11 +63,34 @@ const employees = [
 
 let result = employees.some((employee) => employee.salary > 50000);
 console.log(result); 
-let result1 = employees.filter((employee) => employee.salary > 25000);
-console.log(result1);
+res=[];
+let result1 = employees.filter((employee) =>{
+
+if (employee.salary > 25000)
+    res.push(employee);
+});
+console.log(res);
 let result2 = employees.find((employee) => employee.name === "Rahul");
 console.log(result2);
 let result3 = employees.findIndex((employee) => employee.name === "Rahul");
 console.log(result3);
+
 let result4 = employees.forEach((employee) => 
     console.log(employee.name));
+
+let result5 = employees.reduce((total, employee) =>{
+    if (employee.salary > total.salary){
+        return employee;
+    } else {
+        return total;
+    }
+});
+console.log(result5);
+
+let result6 = employees.map((employee) => {
+    return  employee.salary * 12
+});
+console.log(result6);
+
+let result7 = employees.findLastIndex((employee) => employee.name === "Rahul");
+console.log(result7);
