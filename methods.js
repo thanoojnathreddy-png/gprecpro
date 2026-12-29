@@ -94,3 +94,43 @@ console.log(result6);
 
 let result7 = employees.findLastIndex((employee) => employee.name === "Rahul");
 console.log(result7);
+
+let employees2 = [
+    {id: 1, name: "Rahul", salary: 45000, experience: 2},
+    {id: 2, name: "Priya", salary: 55000, experience: 3},
+    {id: 3, name: "Arjun", salary: 60000, experience: 4},
+    {id: 4, name: "Sneha", salary: 40000, experience: 1},
+    {id: 5, name: "Kiran", salary: 75000, experience: 6}
+];
+let a = [1, 2, 3];
+let b = [4, 5, 6];
+
+console.log(a.concat(b));
+
+let numbers1 = [10, 20, 30, 40];
+
+console.log(numbers1.includes(30));
+
+let name = "HELLO";
+
+let result10 = Array.from(name);
+
+console.log(result10);
+
+let names = ["Rahul", "Priya", "Arjun"];
+
+console.log(names.join(" - "));
+
+let numbers2= [10, 20, 30, 40];
+
+console.log(numbers2.reverse());
+
+let numbers3 = [10, 20, 30, 40, 50];
+
+console.log(numbers3.slice(1, 4));
+
+let numbers4 = [10, 20, 30, 40];
+
+numbers4.splice(1, 2);
+
+console.log(numbers4);
